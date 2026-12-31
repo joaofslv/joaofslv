@@ -1,5 +1,7 @@
 # Olá, eu sou João Gabriel 
 
+Portifólio : https://joaofslv-dev.netlify.app/
+  
 Estudante de Sistemas de Informação, com foco em desenvolvimento backend, APIs REST e bancos de dados.
 
 ## Tecnologias e ferramentas
