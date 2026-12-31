@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu sou João Gabriel 👋
 
-<!--
-**joaofslv/joaofslv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Sistemas de Informação, com foco em desenvolvimento backend, APIs REST e bancos de dados.
 
-Here are some ideas to get you started:
+## Tecnologias e ferramentas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- JavaScript · TypeScript · Python
+- Node.js · Express · Prisma
+- PostgreSQL · SQL Server
+- Docker · Git · GitHub · Linux
+
+## Projetos em destaque
+
+| Projeto | Descrição |
+|---|---|
+| [Controle Financeiro](https://github.com/joaofslv/projeto-financeiro) | Controle de receitas, despesas e contas |
+| [Chamados de TI](https://github.com/joaofslv/projeto-chamado-ti) | Gestão de chamados de suporte técnico |
+| [Nuvizion](https://github.com/joaofslv/projeto-nuvizion) | Configurador de pedidos e pré-atendimento via WhatsApp |
+| [API Mottors](https://github.com/joaofslv/api-projeto-mottors) | API de marketplace de veículos |
+
+## Objetivos
+
+Aprofundar meus conhecimentos em backend, automação e desenvolvimento de aplicações.
